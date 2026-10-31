@@ -68,20 +68,20 @@
   header.top{ padding:20px 18px 10px; }
   .brand{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
   .brand h1{ font-family:'Fraunces', serif; font-weight:600; font-size:1.5rem; margin:0; letter-spacing:-.01em; }
-  .brand .cyc{ font-family:'IBM Plex Mono', monospace; font-size:.72rem; color:var(--ink-soft); text-align:right; line-height:1.3; }
-  .lastline{ margin-top:10px; padding:10px 12px; background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  .brand .cyc{ font-family:'IBM Plex Mono', monospace; font-size:.75rem; color:var(--ink-soft); text-align:right; line-height:1.3; }
+  .lastline{ margin-top:10px; padding:10px 12px; background:var(--surface); border:1px solid var(--line); border-radius:14px;
     display:flex; align-items:center; gap:10px; box-shadow:var(--shadow); }
   .lastline .dot{ width:9px; height:9px; border-radius:50%; flex:none; }
   .lastline .txt{ font-size:.86rem; color:var(--ink-soft); flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .lastline .txt b{ color:var(--ink); font-weight:700; }
-  .lastline .when{ font-family:'IBM Plex Mono', monospace; font-size:.72rem; color:var(--ink-soft); flex:none; }
+  .lastline .when{ font-family:'IBM Plex Mono', monospace; font-size:.75rem; color:var(--ink-soft); flex:none; }
 
-  .queuebadge{ margin-top:8px; padding:8px 12px; background:var(--milk-soft); border:1px solid var(--milk); border-radius:12px;
+  .queuebadge{ margin-top:8px; padding:8px 12px; background:var(--milk-soft); border:1px solid var(--milk); border-radius:14px;
     display:flex; align-items:center; gap:8px; font-size:.8rem; color:var(--milk); font-weight:700; }
   .queuebadge .dot{ width:8px; height:8px; border-radius:50%; background:var(--milk); flex:none; }
   .queuebadge[hidden]{ display:none; } /* same [hidden]-vs-class specificity fix as .sleepband/.medsummary above */
 
-  .sleepband{ margin-top:8px; padding:10px 12px; background:var(--sleep-soft); border:1px solid var(--sleep); border-radius:12px;
+  .sleepband{ margin-top:8px; padding:10px 12px; background:var(--sleep-soft); border:1px solid var(--sleep); border-radius:14px;
     display:flex; align-items:center; gap:10px; }
   /* Pre-existing rendering quirk, unrelated to the motion work but found
      while touching this element: [hidden]'s UA display:none loses to this
@@ -99,7 +99,7 @@
   .sleepband .txt b{ font-weight:800; }
   .sleepband button{ flex:none; border:none; background:var(--sleep); color:#fff; font-weight:800; font-size:.78rem;
     padding:8px 12px; border-radius:9px; cursor:pointer; font-family:'Nunito Sans',sans-serif; }
-  .hint{ font-size:.72rem; color:var(--ink-soft); margin-top:-6px; margin-bottom:2px; }
+  .hint{ font-size:.75rem; color:var(--ink-soft); margin-top:-6px; margin-bottom:2px; }
 
   nav.tabs{ display:flex; gap:4px; margin:14px 18px 0; padding:4px; background:var(--surface); border:1px solid var(--line); border-radius:12px; }
   nav.tabs button{ flex:1; border:none; background:transparent; padding:9px 6px; font:inherit; font-weight:700; font-size:.84rem;
@@ -166,23 +166,24 @@
 
   .stat-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
   .stat{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:14px; box-shadow:var(--shadow); }
-  .stat .label{ font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft); font-weight:700; }
+  .stat .label{ font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft); font-weight:700; }
   .stat .value{ font-family:'Fraunces', serif; font-size:1.9rem; font-weight:600; margin-top:4px; font-variant-numeric:tabular-nums; }
-  .stat .sub{ font-size:.74rem; color:var(--ink-soft); margin-top:2px; }
+  .stat .sub{ font-size:.75rem; color:var(--ink-soft); margin-top:2px; }
   .stat.milk .value{ color:var(--milk); } .stat.wet .value{ color:var(--wet); } .stat.acc .value{ color:var(--accent); } .stat.sleep .value{ color:var(--sleep); }
   .medsummary[hidden]{ display:none; }
   .medsummary{ margin-bottom:16px; }
   .medsum-grid{ display:flex; flex-wrap:wrap; gap:8px; }
-  .medsum-item{ background:var(--good-soft); border:1px solid var(--good); border-radius:12px; padding:8px 12px; min-width:94px; }
-  .medsum-item .medsum-label{ font-size:.72rem; font-weight:700; color:var(--ink); }
+  .medsum-item{ background:var(--good-soft); border:1px solid var(--good); border-radius:14px; padding:8px 12px; flex:1 1 110px; }
+  .medsum-item .medsum-label{ font-size:.75rem; font-weight:700; color:var(--ink); }
   .medsum-item .medsum-count{ font-family:'Fraunces', serif; font-size:1.1rem; font-weight:600; color:var(--good); font-variant-numeric:tabular-nums; }
-  .medsum-item .medsum-sub{ font-size:.68rem; color:var(--ink-soft); margin-top:1px; }
+  .medsum-item .medsum-sub{ font-size:.75rem; color:var(--ink-soft); margin-top:1px; }
   .medsum-item.over{ background:var(--danger-soft); border-color:var(--danger); }
   .medsum-item.over .medsum-count{ color:var(--danger); }
-  .medsum-next{ font-size:.7rem; font-weight:700; margin-top:3px; }
-  .medsum-next.wait, .medsum-next.limit{ color:var(--danger); }
+  .medsum-next{ font-size:.75rem; font-weight:700; margin-top:3px; }
+  .medsum-next.limit{ color:var(--danger); }
+  .medsum-next.wait{ color:var(--ink); } /* waiting is neutral; red is reserved for limit / expired */
   .medsum-next.ok{ color:var(--good); }
-  .tfresh{ font-size:.68rem; font-weight:700; margin-top:2px; }
+  .tfresh{ font-size:.8rem; font-weight:700; margin-top:2px; }
   .tfresh.ok{ color:var(--good); }
   .tfresh.warn{ color:var(--milk); }
   .tfresh.expired{ color:var(--danger); }
@@ -191,23 +192,23 @@
      --ink-soft rather than a faded opacity so contrast holds in both themes. */
   .trow.tmuted .tdot{ opacity:.45; }
   .trow.tmuted .tt{ color:var(--ink-soft); font-weight:600; }
-  .tfresh.tcompact{ font-size:.6rem; font-weight:600; }
+  .tfresh.tcompact{ font-size:.75rem; font-weight:600; }
   .tfresh.expired.tcompact{ color:var(--ink-soft); }
   .linkbtn{ background:none; border:none; color:var(--accent); font:inherit; font-size:.8rem; font-weight:700; padding:8px 0 2px; cursor:pointer; }
   .splitgrid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:6px; }
-  .splitgrid label{ display:block; font-size:.74rem; color:var(--ink-soft); margin-bottom:4px; }
-  .tnap{ font-size:.68rem; font-weight:700; margin-top:2px; }
+  .splitgrid label{ display:block; font-size:.75rem; color:var(--ink-soft); margin-bottom:4px; }
+  .tnap{ font-size:.75rem; font-weight:700; margin-top:2px; }
   .tnap.warn{ color:var(--milk); }
   .tnap.overdue{ color:var(--danger); }
 
   h2.sec{ font-family:'Fraunces', serif; font-size:1rem; font-weight:600; margin:20px 0 8px; }
   .timeline{ display:flex; flex-direction:column; gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
-  .trow{ background:var(--surface); display:flex; align-items:center; gap:10px; padding:10px 12px; }
+  .trow{ background:var(--surface); display:flex; align-items:center; gap:10px; padding:6px 4px 6px 12px; }
   .trow .tdot{ width:8px; height:8px; border-radius:50%; flex:none; }
   .trow .ttime{ font-family:'IBM Plex Mono', monospace; font-size:.76rem; color:var(--ink-soft); width:42px; flex:none; }
   .trow .tmain{ flex:1; min-width:0; }
   .trow .tmain .tt{ font-weight:700; font-size:.88rem; }
-  .trow .tmain .tb{ font-size:.74rem; color:var(--ink-soft); }
+  .trow .tmain .tb{ font-size:.75rem; color:var(--ink-soft); }
   .trow .tdel{ flex:none; border:none; background:transparent; color:var(--ink-soft); opacity:.5; font-size:1rem; cursor:pointer; padding:4px 6px; line-height:1; }
   .trow .tdel:hover{ opacity:1; color:var(--danger); }
   .trow .tedit{ flex:none; border:none; background:transparent; color:var(--ink-soft); opacity:.5; font-size:.92rem; cursor:pointer; padding:4px 6px; line-height:1; }
@@ -220,7 +221,7 @@
     cursor:pointer; box-shadow:var(--shadow); font-family:'Nunito Sans',sans-serif; transition:transform var(--ease-speed-fast) var(--ease-ease); }
   button.cat .cdot{ width:11px; height:11px; border-radius:50%; margin-bottom:10px; }
   button.cat .cname{ font-weight:800; font-size:.98rem; color:var(--ink); }
-  button.cat .cnote{ font-size:.72rem; color:var(--ink-soft); margin-top:2px; }
+  button.cat .cnote{ font-size:.75rem; color:var(--ink-soft); margin-top:2px; }
   button.cat:active{ transform:scale(.96); }
 
   .sheet-backdrop{ position:fixed; inset:0; background:rgba(20,18,26,.42); display:none; align-items:flex-end; justify-content:center; z-index:40; }
@@ -243,7 +244,7 @@
   .sheet h3{ font-family:'Fraunces',serif; font-size:1.15rem; margin:0 0 14px; display:flex; align-items:center; gap:8px; }
   .sheet .swatch{ width:12px; height:12px; border-radius:50%; }
   .field{ margin-bottom:14px; }
-  .field label{ display:block; font-size:.74rem; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); font-weight:700; margin-bottom:7px; }
+  .field label{ display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); font-weight:700; margin-bottom:7px; }
   .chips{ display:flex; flex-wrap:wrap; gap:7px; }
   .chip{ border:1px solid var(--line-strong); background:var(--surface); color:var(--ink); border-radius:999px; padding:8px 14px;
     font-size:.84rem; font-weight:700; cursor:pointer; font-family:'Nunito Sans',sans-serif; transition:transform var(--ease-speed-fast) var(--ease-ease), background var(--ease-speed-fast) var(--ease-ease), border-color var(--ease-speed-fast) var(--ease-ease); }
@@ -282,16 +283,22 @@
   .day-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:13px 14px; margin-bottom:9px; box-shadow:var(--shadow); cursor:pointer; }
   .day-card .dhead{ display:flex; justify-content:space-between; align-items:baseline; }
   .day-card .ddate{ font-weight:800; font-size:.92rem; }
-  .day-card .dwol{ font-size:.7rem; color:var(--ink-soft); font-family:'IBM Plex Mono',monospace; }
-  .day-card .dstats{ display:flex; gap:14px; margin-top:8px; font-size:.78rem; color:var(--ink-soft); flex-wrap:wrap; }
+  .day-card .dwol{ font-size:.75rem; color:var(--ink-soft); font-family:'IBM Plex Mono',monospace; }
+  .day-card .dstats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px 10px; margin-top:8px; font-size:.8rem; color:var(--ink-soft); }
+  .day-card .dstats small{ display:block; font-size:.75rem; color:var(--ink-soft); }
+  .day-card .dchev{ color:var(--ink-soft); font-size:.9rem; transition:transform .2s; }
+  .day-card.open .dchev{ transform:rotate(180deg); }
   .day-card .dstats b{ color:var(--ink); font-variant-numeric:tabular-nums; }
   .day-detail{ margin-top:10px; padding-top:10px; border-top:1px dashed var(--line-strong); }
 
   .growth-chart-wrap{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:10px; box-shadow:var(--shadow); }
   .growth-chart-wrap svg{ width:100%; height:auto; display:block; }
-  .glegend{ display:flex; flex-wrap:wrap; gap:8px 14px; margin:10px 2px 0; font-size:.68rem; color:var(--ink-soft); }
-  .glegend i{ display:inline-block; width:11px; height:3px; border-radius:2px; margin-right:5px; vertical-align:middle; }
-  .growth-note{ font-size:.74rem; color:var(--ink-soft); margin-top:16px; line-height:1.5; }
+  .glegend{ display:flex; flex-wrap:wrap; gap:8px 14px; margin:10px 2px 0; font-size:.75rem; color:var(--ink-soft); }
+  .glegend i{ display:inline-block; width:20px; height:3px; border-radius:2px; margin-right:6px; vertical-align:middle; }
+  .glegend i.dashed{ height:0; background:none; border-top:2px dashed var(--ink-soft); border-radius:0; }
+  .glegend i.dotted{ height:0; background:none; border-top:2px dotted var(--ink-soft); border-radius:0; }
+  .glegend i.bold{ height:4px; }
+  .growth-note{ font-size:.75rem; color:var(--ink-soft); margin-top:16px; line-height:1.5; }
   .gm-row .rowbtns{ justify-content:flex-start; }
   .gm-row .rowbtns button{ font-size:.78rem; padding:8px 14px; }
 
@@ -300,12 +307,26 @@
     display:flex; align-items:center; gap:6px; }
   .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
   .toast .toast-check{ display:inline-flex; align-items:center; justify-content:center; width:16px; height:16px; border-radius:50%;
-    background:var(--good); color:var(--paper); font-size:.66rem; font-weight:800; flex:none; }
+    background:var(--good); color:var(--paper); font-size:.75rem; font-weight:800; flex:none; }
 
-  footer.credit{ text-align:center; padding:16px 10px 4px; font-size:.68rem; color:var(--ink-soft); }
+  footer.credit{ text-align:center; padding:16px 10px 4px; font-size:.75rem; color:var(--ink-soft); }
+  /* ---- design-critique pass: touch targets, banner de-dupe, hierarchy ---- */
+  .trow .tedit, .trow .tdel{ min-width:44px; min-height:44px; display:inline-flex; align-items:center; justify-content:center; padding:0; }
+  .trow .tdel{ margin-left:6px; }
+  nav.tabs button{ min-height:44px; }
+  .sleepband button{ min-height:44px; padding:0 18px; font-size:.85rem; }
+  .chip, .preset, .hist-toggle button, .gm-row .rowbtns button{ min-height:44px; }
+  /* The last-event line only earns its space on Today, and never beside a nap banner that says the same thing.
+     .alert (e.g. "Live updates unavailable") is always shown. */
+  body:not([data-tab="today"]) #lastLine:not(.alert){ display:none; }
+  body.sleep-open #lastLine:not(.alert){ display:none; }
+  .backbtn{ min-height:44px; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink); border-radius:12px; padding:0 16px; font:inherit; font-weight:700; font-size:.85rem; margin-bottom:12px; cursor:pointer; font-family:'Nunito Sans',sans-serif; }
+  .logcta{ width:100%; min-height:48px; border:none; border-radius:14px; background:var(--accent); color:#fff; font:inherit; font-weight:800; font-size:.95rem; margin-bottom:12px; cursor:pointer; font-family:'Nunito Sans',sans-serif; }
+  .stat.compact{ padding:10px 14px; }
+  .stat.compact .value{ font-size:1.35rem; margin-top:2px; }
 </style>
 </head>
-<body>
+<body data-tab="today">
 
 <div class="app">
   <header class="top">
@@ -323,13 +344,13 @@
 
   <nav class="tabs">
     <button data-tab="today" class="active">Today</button>
-    <button data-tab="log">Log</button>
     <button data-tab="history">History</button>
     <button data-tab="growth">Growth</button>
   </nav>
 
   <main>
     <section class="view active" id="view-today">
+      <button class="logcta" id="goLog" type="button">+ Log an entry</button>
       <div class="stat-grid" id="statGrid"></div>
       <div class="medsummary" id="medSummary" hidden></div>
       <h2 class="sec">Today's timeline</h2>
@@ -337,6 +358,7 @@
     </section>
 
     <section class="view" id="view-log">
+      <button class="backbtn" id="backToToday" type="button">← Back to Today</button>
       <div class="cat-grid" id="catGrid"></div>
     </section>
 
@@ -363,12 +385,10 @@
       </div>
       <div class="growth-chart-wrap" id="growthChartWrap"><div class="ease-skeleton-shimmer" style="height:260px;border-radius:10px"></div></div>
       <div class="glegend">
-        <span><i style="background:var(--growth-actual)"></i>Lolu</span>
+        <span><i class="bold" style="background:var(--growth-actual)"></i>Lolu</span>
         <span><i style="background:var(--ink-soft)"></i>50th (median)</span>
-        <span><i style="background:#E8B4A6"></i>0.4th / 2nd / 9th</span>
-        <span><i style="background:#E9C27E"></i>25th</span>
-        <span><i style="background:#9ED6C4"></i>75th</span>
-        <span><i style="background:#C9A7E0"></i>91st / 98th / 99.6th</span>
+        <span><i class="dashed"></i>9th / 91st</span>
+        <span><i class="dotted"></i>2nd / 98th</span>
       </div>
       <div class="rowbtns" style="margin:14px 0">
         <button class="save" id="addWeightBtn" style="flex:none;padding:12px 20px">+ Log a weight</button>
@@ -533,8 +553,9 @@
   var carriedOpenSleep = null;
   var unsubCarried = null;
 
-  function setLastLine(text, color){
+  function setLastLine(text, color, alertState){
     var el = document.getElementById('lastLine');
+    el.classList.toggle('alert', !!alertState);
     el.querySelector('.dot').style.background = cvar(color||'ink-soft');
     el.querySelector('.txt').innerHTML = text;
   }
@@ -570,15 +591,21 @@
   }
 
   // ---------- tabs ----------
+  // The Log view is reached from Today's "+ Log an entry" button, not from the tab bar,
+  // so showView() leaves every tab un-highlighted while it is open.
+  function showView(name){
+    document.querySelectorAll('nav.tabs button').forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    document.body.dataset.tab = name;
+    document.querySelectorAll('section.view').forEach(function(v){ v.classList.remove('active'); });
+    document.getElementById('view-'+name).classList.add('active');
+    if (name === 'history') loadHistory();
+  }
   document.querySelectorAll('nav.tabs button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('nav.tabs button').forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      document.querySelectorAll('section.view').forEach(function(v){ v.classList.remove('active'); });
-      document.getElementById('view-'+btn.dataset.tab).classList.add('active');
-      if (btn.dataset.tab === 'history') loadHistory();
-    });
+    btn.addEventListener('click', function(){ showView(btn.dataset.tab); });
   });
+
+  document.getElementById('goLog').addEventListener('click', function(){ showView('log'); window.scrollTo(0, 0); });
+  document.getElementById('backToToday').addEventListener('click', function(){ showView('today'); window.scrollTo(0, 0); });
 
   // ---------- render: today ----------
   function renderCycLabel(){
@@ -637,8 +664,8 @@
         (lastFeedTs!=null ? ' · <span class="since-ago" data-since="'+lastFeedTs+'" data-label="fed">Last fed '+agoLabel(lastFeedTs)+'</span>' : ' · <span class="since-ago-empty">No feeds since 09:00</span>')+'</div></div>'+
       '<div class="stat wet"><div class="label">Nappies</div><div class="value">'+wetN+' / '+soiledN+'</div><div class="sub">wet / soiled'+
         (lastChangeTs!=null ? ' · <span class="since-ago" data-since="'+lastChangeTs+'" data-label="changed">Last changed '+agoLabel(lastChangeTs)+'</span>' : ' · <span class="since-ago-empty">No nappy changes since 09:00</span>')+'</div></div>'+
-      '<div class="stat acc"><div class="label">Breast</div><div class="value">'+breastN+'</div><div class="sub">session'+(breastN===1?'':'s')+' today'+tally(breastMin, breastNoMin, 'min')+'</div></div>'+
-      '<div class="stat acc"><div class="label">Express</div><div class="value">'+pumpN+'</div><div class="sub">session'+(pumpN===1?'':'s')+' today'+tally(pumpMin, pumpNoMin, 'min')+tally(pumpMl, pumpNoMl, 'ml')+'</div></div>'+
+      '<div class="stat acc compact"><div class="label">Breast</div><div class="value">'+breastN+'</div><div class="sub">session'+(breastN===1?'':'s')+' today'+tally(breastMin, breastNoMin, 'min')+'</div></div>'+
+      '<div class="stat acc compact"><div class="label">Express</div><div class="value">'+pumpN+'</div><div class="sub">session'+(pumpN===1?'':'s')+' today'+tally(pumpMin, pumpNoMin, 'min')+tally(pumpMl, pumpNoMl, 'ml')+'</div></div>'+
       '<div class="stat sleep" style="grid-column:1/-1"><div class="label">Sleep</div><div class="value">'+(sleepMin?durLabel(sleepMin):'0 min')+'</div>'+
       '<div class="sub">'+sleepN+' nap'+(sleepN===1?'':'s')+' logged'+(sleepOpen?' · one still going':'')+'</div></div>';
     renderSleepBanner();
@@ -665,6 +692,7 @@
   function renderSleepBanner(){
     var ref = currentOpenSleep();
     var el = document.getElementById('sleepBanner');
+    document.body.classList.toggle('sleep-open', !!ref);
     if (!ref){ el.hidden = true; el.innerHTML=''; sleepBannerWasVisible = false; return; }
     var open = ref.ev;
     var sinceLabel = escText((ref.dateStr !== currentCycle) ? (open.t+' ('+fmtDateLabel(ref.dateStr)+')') : open.t);
@@ -746,7 +774,7 @@
   function renderTimeline(){
     syncHistoryToday();
     var el = document.getElementById('todayTimeline');
-    if (!todayEvents.length){ el.outerHTML = '<div class="timeline" id="todayTimeline"><div class="empty" style="grid-column:1/-1">Nothing logged yet today — tap Log to start.</div></div>'; prevTimelineIds = {}; return; }
+    if (!todayEvents.length){ el.outerHTML = '<div class="timeline" id="todayTimeline"><div class="empty" style="grid-column:1/-1">Nothing logged yet today — tap + Log an entry to start.</div></div>'; prevTimelineIds = {}; return; }
     var sorted = todayEvents.slice().sort(function(a,b){ return cycleTimeKey(b.t) - cycleTimeKey(a.t); });
     var prevIds = prevTimelineIds || {};
     var nextIds = {};
@@ -1670,7 +1698,7 @@
         checkCarriedOpenSleep();
       })
       .subscribe(function(status){
-        if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT'){ setLastLine('Live updates unavailable — reload to refresh.'); }
+        if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT'){ setLastLine('Live updates unavailable — reload to refresh.', null, true); }
       });
     unsubToday = function(){ db.removeChannel(channel); };
   }
@@ -1760,11 +1788,11 @@
     return t;
   }
 
-  function expressBits(min, ml){
+  function expressSub(min, ml){
     var bits = [];
     if (min) bits.push(min + ' min');
     if (ml) bits.push(ml + ' ml');
-    return bits.length ? ' (' + bits.join(' · ') + ')' : '';
+    return bits.length ? '<small>' + bits.join(' · ') + '</small>' : '';
   }
 
   function refreshHistoryDay(dateStr){
@@ -1830,9 +1858,9 @@
     if (historyMode === 'days'){
       el.innerHTML = historyDays.map(function(d){
         var t = dayTotals(d.events);
-        return '<div class="day-card" data-date="'+escText(d.date)+'"><div class="dhead"><div class="ddate">'+fmtDateLabel(d.date)+'</div></div>'+
+        return '<div class="day-card" data-date="'+escText(d.date)+'"><div class="dhead"><div class="ddate">'+fmtDateLabel(d.date)+'</div><span class="dchev" aria-hidden="true">▾</span></div>'+
           '<div class="dstats"><span><b>'+t.ml+'ml</b> bottle</span><span><b>'+t.wet+'</b> wet</span><span><b>'+t.soiled+'</b> soiled</span>'+
-          '<span><b>'+t.breast+'</b> breast'+(t.breastMin?' ('+t.breastMin+' min)':'')+'</span><span><b>'+t.pump+'</b> express'+expressBits(t.pumpMin, t.pumpMl)+'</span><span><b>'+(t.sleepMin?durLabel(t.sleepMin):'0 min')+'</b> sleep</span></div>'+
+          '<span><b>'+t.breast+'</b> breast'+(t.breastMin?'<small>'+t.breastMin+' min</small>':'')+'</span><span><b>'+t.pump+'</b> express'+expressSub(t.pumpMin, t.pumpMl)+'</span><span><b>'+(t.sleepMin?durLabel(t.sleepMin):'0 min')+'</b> sleep</span></div>'+
           '<div class="day-detail" style="display:none"></div></div>';
       }).join('');
       function expandCard(card){
@@ -1863,12 +1891,13 @@
               });
             });
             det.style.display = 'block';
+            card.classList.add('open');
       }
       el.querySelectorAll('.day-card').forEach(function(card){
         card.addEventListener('click', function(){
           var det = card.querySelector('.day-detail');
           if (det.style.display === 'none'){ expandedHistoryDates[card.dataset.date] = true; expandCard(card); }
-          else { delete expandedHistoryDates[card.dataset.date]; det.style.display = 'none'; }
+          else { delete expandedHistoryDates[card.dataset.date]; det.style.display = 'none'; card.classList.remove('open'); }
         });
         if (expandedHistoryDates[card.dataset.date]) expandCard(card);
       });
@@ -1887,7 +1916,7 @@
         var w = weeks[wk]; var sorted = w.days.slice().sort();
         return '<div class="day-card"><div class="dhead"><div class="ddate">'+wk+'</div><div class="dwol">'+sorted.length+' day'+(sorted.length===1?'':'s')+' logged</div></div>'+
           '<div class="dstats"><span><b>'+w.ml+'ml</b> bottle</span><span><b>'+w.wet+'</b> wet</span><span><b>'+w.soiled+'</b> soiled</span>'+
-          '<span><b>'+w.breast+'</b> breast'+(w.breastMin?' ('+w.breastMin+' min)':'')+'</span><span><b>'+w.pump+'</b> express'+expressBits(w.pumpMin, w.pumpMl)+'</span><span><b>'+(w.sleepMin?durLabel(w.sleepMin):'0 min')+'</b> sleep</span></div></div>';
+          '<span><b>'+w.breast+'</b> breast'+(w.breastMin?'<small>'+w.breastMin+' min</small>':'')+'</span><span><b>'+w.pump+'</b> express'+expressSub(w.pumpMin, w.pumpMl)+'</span><span><b>'+(w.sleepMin?durLabel(w.sleepMin):'0 min')+'</b> sleep</span></div></div>';
       }).join('');
     }
   }
@@ -1923,7 +1952,8 @@
     {label:'50th', z:0},{label:'75th', z:0.6745},{label:'91st', z:1.3408},{label:'98th', z:2.0537},{label:'99.6th', z:2.6521}
   ];
   var CENTILE_COLORS = ['#E8B4A6','#E8B4A6','#E9C27E','#E9C27E','var(--ink-soft)','#9ED6C4','#9ED6C4','#C9A7E0','#C9A7E0'];
-  var CENTILE_DASH   = [1,0,1,0,0,0,1,0,1];
+  var CHART_LINES = [1,2,4,6,7]; // 2nd, 9th, 50th, 91st, 98th
+  var CENTILE_STYLE = {1:{w:1.6,dash:'2,3'}, 2:{w:1.6,dash:'6,3'}, 4:{w:2.6,dash:''}, 6:{w:1.6,dash:'6,3'}, 7:{w:1.6,dash:'2,3'}};
 
   function lmsAt(ageWeeks){
     var g = GROWTH_GRID;
@@ -2009,7 +2039,7 @@
     var maxAge = 26;
     measurements.forEach(function(m){ var a=ageWeeksFor(m.date); if (a > maxAge-4) maxAge = a+6; });
     maxAge = Math.min(Math.max(maxAge, 16), GROWTH_GRID[GROWTH_GRID.length-1].wk);
-    var steps = 48, W=600, H=320, padL=34, padR=12, padT=12, padB=30;
+    var steps = 48, W=360, H=300, padL=26, padR=34, padT=12, padB=26;
     var plotW = W-padL-padR, plotH = H-padT-padB;
     var sampleAges = []; for (var i=0;i<=steps;i++){ sampleAges.push(maxAge*i/steps); }
 
@@ -2028,25 +2058,28 @@
     var svg = '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Weight-for-age chart">';
     for (var gy=Math.ceil(yMin); gy<=yMax; gy+=1){
       svg += '<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+Y(gy).toFixed(1)+'" y2="'+Y(gy).toFixed(1)+'" style="stroke:var(--line);stroke-width:1"/>';
-      svg += '<text x="'+(padL-6)+'" y="'+(Y(gy)+3).toFixed(1)+'" font-size="9" text-anchor="end" style="fill:var(--ink-soft)">'+gy+'</text>';
+      svg += '<text x="'+(padL-6)+'" y="'+(Y(gy)+3).toFixed(1)+'" font-size="12" text-anchor="end" style="fill:var(--ink-soft)">'+gy+'</text>';
     }
     var xTickStep = maxAge<=30 ? 4 : (maxAge<=60 ? 8 : 16);
     for (var gx=0; gx<=maxAge; gx+=xTickStep){
       svg += '<line x1="'+X(gx).toFixed(1)+'" x2="'+X(gx).toFixed(1)+'" y1="'+padT+'" y2="'+(H-padB)+'" style="stroke:var(--line);stroke-width:1"/>';
-      svg += '<text x="'+X(gx).toFixed(1)+'" y="'+(H-padB+13)+'" font-size="9" text-anchor="middle" style="fill:var(--ink-soft)">'+gx+'w</text>';
+      svg += '<text x="'+X(gx).toFixed(1)+'" y="'+(H-padB+16)+'" font-size="12" text-anchor="middle" style="fill:var(--ink-soft)">'+gx+'w</text>';
     }
-    curves.forEach(function(pts, idx){
+    // Five lines, each labelled at its right-hand end, instead of nine lines and a colour key:
+    // 2nd/98th dotted, 9th/91st dashed, median solid — told apart by pattern as well as hue.
+    CHART_LINES.forEach(function(idx){
+      var pts = curves[idx];
       var d = sampleAges.map(function(a,i2){ return (i2===0?'M':'L')+X(a).toFixed(1)+','+Y(pts[i2]).toFixed(1); }).join(' ');
-      var isMedian = CENTILES[idx].label === '50th';
-      svg += '<path d="'+d+'" fill="none" style="stroke:'+CENTILE_COLORS[idx]+';stroke-width:'+(isMedian?2.4:1.1)+'px;'+
-        (CENTILE_DASH[idx]?'stroke-dasharray:4,3;':'')+'opacity:'+(isMedian?1:0.85)+'"/>';
+      var st = CENTILE_STYLE[idx];
+      svg += '<path d="'+d+'" fill="none" style="stroke:'+CENTILE_COLORS[idx]+';stroke-width:'+st.w+'px;'+(st.dash?'stroke-dasharray:'+st.dash+';':'')+'"/>';
+      svg += '<text x="'+(W-padR+4)+'" y="'+(Y(pts[pts.length-1])+4).toFixed(1)+'" font-size="12" text-anchor="start" style="fill:var(--ink-soft)">'+CENTILES[idx].label+'</text>';
     });
     var sortedM = measurements.slice().sort(function(a,b){ return a.date<b.date?-1:1; });
     if (sortedM.length){
       var d2 = sortedM.map(function(m,i3){ return (i3===0?'M':'L')+X(ageWeeksFor(m.date)).toFixed(1)+','+Y(m.kg).toFixed(1); }).join(' ');
-      svg += '<path d="'+d2+'" fill="none" style="stroke:var(--growth-actual);stroke-width:2.6px"/>';
+      svg += '<path d="'+d2+'" fill="none" style="stroke:var(--growth-actual);stroke-width:3.6px"/>';
       sortedM.forEach(function(m){
-        svg += '<circle cx="'+X(ageWeeksFor(m.date)).toFixed(1)+'" cy="'+Y(m.kg).toFixed(1)+'" r="4.3" style="fill:var(--growth-actual);stroke:var(--surface);stroke-width:1.5px"/>';
+        svg += '<circle cx="'+X(ageWeeksFor(m.date)).toFixed(1)+'" cy="'+Y(m.kg).toFixed(1)+'" r="5.5" style="fill:var(--growth-actual);stroke:var(--surface);stroke-width:2px"/>';
       });
     }
     svg += '</svg>';
@@ -2074,7 +2107,7 @@
       return '<div class="day-card gm-row'+animClass+'" style="cursor:default">'+
         '<div class="dhead"><div class="ddate">'+fmtDateLabel(m.date)+'</div><div class="dwol">'+ageLabel(a)+' old</div></div>'+
         '<div class="dstats"><span><b>'+fmtKg(m.kg)+' kg</b></span>'+
-        '<span><b>'+r.pct.toFixed(1)+'th</b> percentile</span><span>'+bandLabel(r.pct)+'</span></div>'+
+        '<span><b>'+r.pct.toFixed(1)+'</b> percentile</span><span>'+bandLabel(r.pct)+'</span></div>'+
         (m.note ? '<div class="dstats" style="margin-top:2px"><span>'+escText(m.note)+'</span></div>' : '')+
         '<div class="rowbtns"><button class="cancel gm-edit" data-id="'+escText(m.id)+'">Edit</button>'+
         '<button class="cancel gm-del" data-id="'+escText(m.id)+'" style="color:var(--danger);border-color:var(--danger)">Delete</button></div>'+
@@ -2110,7 +2143,7 @@
     var latest = measurements.slice().sort(function(a,b){ return a.date<b.date?1:-1; })[0];
     if (latest){
       var a = ageWeeksFor(latest.date), r = percentileFor(latest.kg, a);
-      summary.innerHTML = 'Latest: <b>'+fmtKg(latest.kg)+' kg</b> at '+ageLabel(a)+' old — <b>'+r.pct.toFixed(1)+'th percentile</b> ('+bandLabel(r.pct)+') on the UK-WHO girls chart.';
+      summary.innerHTML = 'Latest: <b>'+fmtKg(latest.kg)+' kg</b> at '+ageLabel(a)+' old — <b>percentile '+r.pct.toFixed(1)+'</b> (band '+bandLabel(r.pct)+') on the UK-WHO girls chart.';
     } else {
       summary.textContent = 'No weights logged yet.';
     }
